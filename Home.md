@@ -9,3 +9,8 @@ The results are displayed in secondss:
 
 ![image](https://user-images.githubusercontent.com/92265738/147710553-edd11dd0-cb58-4a89-aaf0-991d505fd2e7.png)
 ![image](https://user-images.githubusercontent.com/92265738/147710604-a9e0db38-fa96-453f-8239-3f02be2a866e.png)
+  
+  
+We can clearly see that Java's run times are better than Python's, but that's not surprising. The quote is taken from the "tutorialspoint" website:  
+  
+_"Python is an interpreted language, while java is a compiled language. Interpreted code is always slower than direct machine code because it takes a lot more instructions in order to implement an interpreted instruction than to implement an actual machine instruction."_
