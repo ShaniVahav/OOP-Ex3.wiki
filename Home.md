@@ -1,0 +1,11 @@
+Welcome to the Ex3_OOP wiki!
+
+Here we will show you a comparison between the runtimes we had for the java algorithms (for more information you can go to Repo Ex2_OOP) and the algorithms in the Python language.
+
+The results are displayed in secondss:
+
+![image](https://user-images.githubusercontent.com/92265738/147710114-2b08274d-107f-4b15-b135-7e32f1ceac47.png)
+![image](https://user-images.githubusercontent.com/92265738/147710386-670aec7a-842e-4e1e-a2bc-0478abe32db3.png)  
+    
+![image](https://user-images.githubusercontent.com/92265738/147710553-edd11dd0-cb58-4a89-aaf0-991d505fd2e7.png)
+![image](https://user-images.githubusercontent.com/92265738/147710604-a9e0db38-fa96-453f-8239-3f02be2a866e.png)
