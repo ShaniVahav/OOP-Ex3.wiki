@@ -1,6 +1,12 @@
 Welcome to the Ex3_OOP wiki!
 
-Here we will show you a comparison between the runtimes we had for the java algorithms (for more information you can visit Repo Ex2_OOP - (https://github.com/ShaniVahav/Ex2_OOP.git) and the algorithms in the Python language.
+Here we will show you a comparison between the runtimes we had for the java algorithms (for more information you can visit Repo Ex2_OOP - (https://github.com/ShaniVahav/Ex2_OOP.git) and the algorithms in the Python language.  
+
+The specification of the computer on which the project in Java and Python was run:  
+Processor: Intel Core i5 (CPU)  
+Operating System: Windows 10 Pro Education, version 1909  
+Memory (RAM): 20.0 GB  
+
 
 The results are displayed in secondss:
 
